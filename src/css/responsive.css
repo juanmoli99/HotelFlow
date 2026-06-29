@@ -1,0 +1,9 @@
+@media (max-width: 900px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  .dashboard {
+    padding: 20px;
+  }
+}

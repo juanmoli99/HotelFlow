@@ -1,0 +1,35 @@
+.btn {
+  border: none;
+
+  cursor: pointer;
+
+  border-radius: 12px;
+
+  padding: 12px 20px;
+
+  font-weight: 600;
+
+  transition: var(--transition);
+}
+
+.btn-primary {
+  background: var(--primary);
+
+  color: white;
+}
+
+.btn-primary:hover {
+  background: var(--primary-hover);
+}
+
+.btn-outline {
+  background: white;
+
+  border: 1px solid var(--border);
+}
+
+.btn-danger {
+  background: #fee2e2;
+
+  color: #991b1b;
+}
